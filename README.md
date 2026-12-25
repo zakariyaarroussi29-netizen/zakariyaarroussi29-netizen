@@ -20,5 +20,5 @@ I work on **deep learning for fault diagnosis of rotating machinery**, with a fo
 ##  Contact
  zakariyaarroussi29@gmail.com · 
  Shanghai, China
-
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0007--9739--6492-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0007-9739-6492)
 *Research code will be released here as papers are published.*
